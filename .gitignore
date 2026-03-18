@@ -1,9 +1,8 @@
-# ═══════════════════════════════════════════════════════════
+# ═══════════════════════════════════════════════════════
 # Magic Recruit — .gitignore
-# Place this file at the ROOT of your magic-recruit folder
-# ═══════════════════════════════════════════════════════════
+# ═══════════════════════════════════════════════════════
 
-# ─── SECRETS — NEVER commit these ───────────────────────────
+# ─── SECRETS ──────────────────────────────────────────
 .env
 .env.local
 .env.production
@@ -12,13 +11,8 @@
 *.key
 *.p12
 *.pfx
-id_rsa
-id_rsa.pub
-*.secrets
-secrets.json
-deployment-secrets.txt
 
-# ─── Python ──────────────────────────────────────────────────
+# ─── Python ──────────────────────────────────────────
 __pycache__/
 *.py[cod]
 *.pyo
@@ -37,52 +31,29 @@ env/
 htmlcov/
 .coverage
 coverage.xml
-*.log
 
-# ─── Node / Next.js ──────────────────────────────────────────
+# ─── Node / Next.js ─────────────────────────────────
 node_modules/
-frontend/.next/
-frontend/out/
-frontend/.vercel/
-frontend/next-env.d.ts
+.next/
+out/
+.vercel/
+next-env.d.ts
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnp/
 .pnp.js
+package-lock.json
 
-# ─── Docker ──────────────────────────────────────────────────
-# Keep docker-compose.yml and Dockerfiles — DO commit those
-# But ignore local override files
+# ─── Docker ──────────────────────────────────────────
 docker-compose.override.yml
 docker-compose.local.yml
-*.tar
 
-# ─── Terraform ───────────────────────────────────────────────
-# Keep main.tf — DO commit that
-# But ignore state files and generated files (contain secrets)
-magic-recruit-aws/terraform/.terraform/
-magic-recruit-aws/terraform/.terraform.lock.hcl
-magic-recruit-aws/terraform/terraform.tfstate
-magic-recruit-aws/terraform/terraform.tfstate.backup
-magic-recruit-aws/terraform/terraform.tfvars
-magic-recruit-aws/terraform/terraform.tfvars.json
-magic-recruit-aws/terraform/deployment-secrets.txt
-magic-recruit-aws/terraform/*.auto.tfvars
-
-# ─── AWS ─────────────────────────────────────────────────────
-.aws/
-aws-exports.js
-amplify/
-
-# ─── Resume uploads / storage ────────────────────────────────
+# ─── Resume uploads / storage ────────────────────────
 backend/storage/
-*.pdf
-*.docx
-*.doc
 uploads/
 
-# ─── IDE and OS files ────────────────────────────────────────
+# ─── IDE and OS files ────────────────────────────────
 .idea/
 .vscode/
 *.swp
@@ -91,13 +62,12 @@ uploads/
 Thumbs.db
 desktop.ini
 
-# ─── Misc ────────────────────────────────────────────────────
+# ─── Logs ────────────────────────────────────────────
+*.log
+
+# ─── Misc ────────────────────────────────────────────
 *.zip
+*.tar
 *.tar.gz
 *.bak
 *.tmp
-
-frontend/.next
-frontend/node_modules
-
-
